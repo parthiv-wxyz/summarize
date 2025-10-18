@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Paper Summarizer</title>
+</head>
+<body>
+    <h1>AI Research Paper Summarizer</h1>
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" name="pdf" accept=".pdf" required>
+        <button type="submit">Summarize</button>
+    </form>
+    <h2>Summary:</h2>
+    <pre>{{ summary }}</pre>
+</body>
+</html>
